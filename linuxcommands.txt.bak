@@ -15,6 +15,9 @@ to check the java process with process I'd & Paths----for pid in $(ps aux | grep
 
 
 
+
+
+
  
  
  
